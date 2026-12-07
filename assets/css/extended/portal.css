@@ -35,6 +35,11 @@
 .portal-game-preview { position: relative; aspect-ratio: 16 / 10; overflow: hidden; background: #101716; }
 .portal-game-preview iframe { position: absolute; top: 0; left: 0; width: 250%; height: 250%; transform: scale(.4); transform-origin: top left; border: 0; pointer-events: none; color-scheme: dark; }
 .portal-game-preview > img { width: 100%; height: 100%; object-fit: cover; }
+.portal-preview-slideshow { position: absolute; inset: 0; background: #101716; }
+.portal-preview-slideshow img { position: absolute; width: 100%; height: 100%; object-fit: contain; }
+.portal-preview-slideshow img:nth-child(2) { animation: portal-preview-swap 10s infinite; }
+@keyframes portal-preview-swap { 0%, 45%, 100% { opacity: 0; } 50%, 95% { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .portal-preview-slideshow img:nth-child(2) { animation: none; opacity: 0; } }
 .portal-preview-link { position: absolute; inset: 0; display: flex; align-items: end; justify-content: end; padding: 16px; background: linear-gradient(transparent 70%, #0008); }
 .portal-preview-link > span { border: 1px solid #9de6bd66; background: #101716e8; color: #c7f4da; padding: 7px 12px; border-radius: 6px; font-size: 13px; }
 .portal-game-copy { padding: 24px; }
