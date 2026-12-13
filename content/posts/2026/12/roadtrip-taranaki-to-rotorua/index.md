@@ -4,6 +4,10 @@ description: "ニュージーランド北島をTaranakiからRotoruaへロード
 date: 2026-12-13
 draft: false
 slug: "roadtrip-taranaki-to-rotorua"
+cover:
+  image: "images/roadtrip-dolphin-cover.jpg"
+  alt: "イルカが車を運転して緑に囲まれた村のトンネルを進むイラスト"
+  relative: true
 categories:
   - "ニュージーランド"
 tags:
