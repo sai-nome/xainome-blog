@@ -8,6 +8,12 @@ draft: false
 slug: "horde-hunter-godot-codex"
 author: "サイノメ"
 ShowToc: true
+cover:
+  image: "images/horde-hunter-cover.webp"
+  alt: "GodotとCodexを使ったゲーム制作とGitHub・Cloudflareでの公開を喜ぶイルカ"
+  caption: "Horde Hunterの制作から公開までをイメージしたイラスト。"
+  relative: true
+  hiddenInSingle: false
 categories:
   - "it"
   - "ゲーム"
